@@ -1,0 +1,22 @@
+{
+  "index.wasm": {
+    "size": 39514754,
+    "type": "application/wasm",
+    "parts": [
+      "index.wasm.2862a06f11ad1579.part0",
+      "index.wasm.2862a06f11ad1579.part1"
+    ]
+  },
+  "index.pck": {
+    "size": 46507604,
+    "type": "application/octet-stream",
+    "parts": [
+      "index.pck.33672d960cdf1e51.part0",
+      "index.pck.33672d960cdf1e51.part1",
+      "index.pck.33672d960cdf1e51.part2",
+      "index.pck.33672d960cdf1e51.part3",
+      "index.pck.33672d960cdf1e51.part4",
+      "index.pck.33672d960cdf1e51.part5"
+    ]
+  }
+}
