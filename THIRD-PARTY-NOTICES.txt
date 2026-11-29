@@ -1,0 +1,15 @@
+Godot Engine 4.7.2 (MIT License):
+https://github.com/godotengine/godot/blob/4.7.2-stable/LICENSE.txt
+
+Godot third-party component notices (also in GODOT-THIRD-PARTY-LICENSES.txt):
+https://github.com/godotengine/godot/blob/4.7.2-stable/COPYRIGHT.txt
+
+Discord Embedded App SDK 2.5.0 (MIT License):
+https://github.com/discord/embedded-app-sdk
+
+The bundled JavaScript also includes the open-source dependencies declared in
+web/discord/package-lock.json in the development project. Their bundled license
+notices are distributed in LICENSES-JAVASCRIPT.txt.
+
+Noto Sans SC (SIL Open Font License 1.1): see FONT-LICENSE.txt.
+https://github.com/google/fonts/tree/main/ofl/notosanssc
