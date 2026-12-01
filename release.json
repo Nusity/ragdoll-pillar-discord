@@ -1,0 +1,10 @@
+{
+  "release_id": "c0b8bcd6-43b9-4722-b9fe-a50e83df0230",
+  "created_at": "2026-12-01T12:57:55.803163+00:00",
+  "source_commit": "50adec41da8064785652c083c763a44e0376b108",
+  "source_dirty": true,
+  "verified_files": {
+    "index.html": "6557d96c796be512fc64e89256a16410e09fc05fd867da89bf10717e14b6a289",
+    "chunks.748c8ccf95f15509.json": "748c8ccf95f155099fac4208a69a2682cbb1276ea4556805b811949088cf9327"
+  }
+}

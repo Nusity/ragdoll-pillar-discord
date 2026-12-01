@@ -2,10 +2,11 @@
 
 By **Elren / Elren Nullworks**. Support: **2855126561@qq.com**.
 
-This repository contains a single-player Web preview of Ragdoll Pillar for GitHub
-Pages and Discord Activities. Purchases, rewarded ads, online leaderboards, and
-world-event data in this preview are simulated. There is no real-money billing
-integration. Progress is stored locally in the browser.
+This repository contains a free, single-player Web preview of Ragdoll Pillar for
+GitHub Pages and Discord Activities. Players can share Weekly Pillar Challenge
+scores and run the same challenge on their own devices. Progress and personal
+best scores are stored locally. The standard leaderboards and world-event data
+are simulated. Real-money purchases and rewarded ads are unavailable.
 
 Game artwork, code, and branding retain their respective owners' rights. The
 presence of third-party license files does not license the entire game under
