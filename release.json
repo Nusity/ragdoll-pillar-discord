@@ -1,10 +1,10 @@
 {
-  "release_id": "28357de8-9237-4c1b-a599-b6f2bbdf2255",
-  "created_at": "2026-12-01T15:30:27.888430+00:00",
+  "release_id": "65ba7f7e-4186-4148-93c4-7f7570fdebeb",
+  "created_at": "2026-12-02T15:39:59.609690+00:00",
   "source_commit": "50adec41da8064785652c083c763a44e0376b108",
   "source_dirty": true,
   "verified_files": {
-    "index.html": "458cd5b554411e539f95bd05eb391a99935b98119e99ed1d847bff5886e7a78b",
-    "chunks.748c8ccf95f15509.json": "748c8ccf95f155099fac4208a69a2682cbb1276ea4556805b811949088cf9327"
+    "index.html": "399929a5c2b114eec1550a3be459b74a58d550f5cbbaed24e0b4375ba3e67383",
+    "chunks.80f12eed176d8a48.json": "80f12eed176d8a4812f30b5e5d77aecdf2c9810e317e257510b3ff967656c125"
   }
 }
